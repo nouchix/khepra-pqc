@@ -13,7 +13,8 @@ Cryptographic Module.
 | Symmetric encryption | AES-256-GCM, module-generated nonces | SP 800-38D | `crypto/aes`, `crypto/cipher` |
 
 ML-KEM-1024 and ML-DSA-87 are the parameter sets the NSA CNSA 2.0 suite
-requires. This module offers no other parameter sets for new keys.
+requires. This module offers no other parameter sets for new keys. It contains
+no home-made algorithms.
 
 ## FIPS 140-3 status
 
@@ -74,5 +75,29 @@ go test ./envelope -run '^$' -fuzz FuzzOpen -fuzztime 60s
 
 ## License
 
-See [LICENSE](LICENSE). Copyright SOUHIMBOU DOH KONE LLC, exclusively licensed
-to SecRed Knowledge Inc.
+This is **source-available** software under KSCL-1.1, not open source as the
+Open Source Initiative defines it. The [LICENSE](LICENSE) has the exact terms.
+
+| You want to | Cost |
+|---|---|
+| Read, learn, research, teach, evaluate, test, share | Free, no key |
+| Use it in production for a business, agency or other organization | License key: sales@nouchix.com |
+| Offer it to others as a service or inside a product | Written agreement: sales@nouchix.com |
+
+That includes importing this module into your own production software. A license
+key for a NouchiX product covers this library as part of that product.
+
+Contributions are closed: only NouchiX writes this code. See
+[CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities to
+security@nouchix.com; see [SECURITY.md](SECURITY.md). Never post or send us
+classified information, CUI, export-controlled data or private keys.
+
+Copyright 2024-2026 SOUHIMBOU DOH KONE LLC, exclusively licensed to SecRed
+Knowledge Inc., doing business as NouchiX. Patent pending: U.S. Patent
+Application No. 19/934,209.
+
+NouchiX is a private, independent company. No government body, and no other
+employer, client or business partner of the people behind NouchiX, makes,
+sponsors, endorses or supports this software. References to NIST, NSA, FIPS and
+CNSA describe the standards only. The software contains encryption. You are
+responsible for following U.S. export and sanctions laws.
